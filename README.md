@@ -9,11 +9,22 @@ official Unicode CLDR mapping and verified on **macOS 27.0 (26A428)**.
 
 All files in this project live in this folder. Paths below are relative to it.
 
+## Keyboard layout
+
+![Lisu Unicode (Basic) base layer](docs/keyboard-basic-base.png)
+
+![Lisu Unicode (Basic) Shift layer](docs/keyboard-basic-shift.png)
+
+The Fraser alphabet intentionally uses capital-Latin-like shapes, so some Lisu
+letters resemble the Latin key labels. The large colored glyph is the character
+that is typed; the small gray label is the physical key.
+
 ## Files
 
 - `LisuUnicodeBasic.keylayout` — source layout (UTF-8 XML).
 - `LisuUnicode.icns` — menu-bar input-source icon: a gray rounded-square badge with a white `ꓯ` (U+A4EF, Lisu letter AE), the upside-down A glyph. The installer names it `LisuUnicodeBasic.icns`.
 - `make_lisu_icon.py`, `LisuIcons.iconset/` — icon source and renderer (uses Apple's bundled Noto Sans Lisu).
+- `make_layout_images.py`, `docs/` — generator and PNG diagrams of both key layers.
 - `build_lisu_layouts.py` — regenerates the layout from the embedded CLDR table.
 - `verify_lisu_layouts.swift` — native test: registers the layout with Text Input Services and checks key translations through `UCKeyTranslate`.
 - `make_installer_art.py`, `build_installer.sh`, `installer/` — installer sources.
@@ -34,6 +45,7 @@ Build it with:
 python3 build_lisu_layouts.py          # regenerates + XML check
 python3 make_lisu_icon.py && iconutil -c icns -o LisuUnicode.icns LisuIcons.iconset
 python3 make_installer_art.py          # light/dark branded backgrounds
+python3 make_layout_images.py          # docs/keyboard-basic-*.png
 sh build_installer.sh                  # component pkg -> LisuUnicodeKeyboard.pkg
 ```
 
