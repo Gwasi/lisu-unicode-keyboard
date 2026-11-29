@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Read Me</title>
+<style>
+  /* Inherit Installer's text color in both light and dark appearances. */
+  body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; margin: 0; padding: 0 8px; line-height: 1.5; }
+  h1 { font-size: 22px; margin: 0 0 10px; }
+  h2 { font-size: 15px; margin: 16px 0 6px; }
+  p, li { font-size: 13px; margin: 8px 0; }
+  ol { padding-left: 22px; margin: 8px 0; }
+  .row { border-left: 3px solid; padding: 4px 0 4px 12px; margin: 7px 0; font-size: 13px; }
+  code { font-family: Menlo, monospace; }
+  .glyph { font-family: "Noto Sans Lisu", "Arial Unicode MS", sans-serif; font-size: 17px; }
+  .foot { font-size: 11px; margin-top: 16px; border-top: 1px solid; padding-top: 8px; }
+</style>
+</head>
+<body>
+  <h1>Read Me</h1>
+
+  <h2>Enable after installing</h2>
+  <ol>
+    <li>Open <b>System Settings → Keyboard → Text Input → Edit…</b></li>
+    <li>Click <b>+</b>, choose <b>Others</b>, then add <b>Lisu Unicode (Basic)</b>.</li>
+    <li>Select the new layout from the input menu (icon: upside-down A, ꓯ). If it is missing, log out and back in once.</li>
+  </ol>
+
+  <h2>Typing</h2>
+  <div class="row"><b>Unshifted keys</b> — base layer (mostly consonants).</div>
+  <div class="row"><b>Shift</b> — second layer (vowels, tone marks, punctuation).</div>
+  <div class="row"><b>Caps Lock</b> — inert, because Lisu is unicameral.</div>
+  <div class="row"><b>Option / Command / Control</b> — left free for macOS shortcuts (Option+Space still inserts a space).</div>
+
+  <h2>Coverage</h2>
+  <p>All 48 Lisu characters are available: <span class="glyph">ꓐ ꓑ ꓒ ꓓ ꓔ ꓕ ꓖ ꓗ ꓘ ꓙ ꓚ ꓛ ꓜ ꓝ ꓞ ꓟ ꓠ ꓡ ꓢ ꓣ ꓤ ꓥ ꓦ ꓧ ꓨ ꓩ ꓪ ꓫ ꓬ ꓭ ꓮ ꓯ ꓰ ꓱ ꓲ ꓳ ꓴ ꓵ ꓶ ꓷ ꓸ ꓹ ꓺ ꓻ ꓼ ꓽ ꓾ ꓿</span>, plus the modifier letters <span class="glyph">ʼ</span> (U+02BC) and <span class="glyph">ˍ</span> (U+02CD), and the tone sequences <span class="glyph">ꓹꓼ</span> and <span class="glyph">ꓸꓼ</span>.</p>
+
+  <h2>Uninstalling</h2>
+  <p>Run <code>/Library/Application Support/Lisu Keyboard/Uninstall.command</code>, then log out and back in.</p>
+
+  <div class="foot">Sources: Apple TN2056, Unicode CLDR 43, Unicode 18.0 Lisu block.</div>
+</body>
+</html>
