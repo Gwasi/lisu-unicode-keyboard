@@ -9,6 +9,12 @@ official Unicode CLDR mapping and verified on **macOS 27.0 (26A428)**.
 
 All files in this project live in this folder. Paths below are relative to it.
 
+## Download
+
+Get the ready-to-run installer from the
+[**v1.0 release**](https://github.com/Gwasi/lisu-unicode-keyboard/releases/tag/v1.0):
+`LisuUnicodeKeyboard.pkg`.
+
 ## Keyboard layout
 
 ![Lisu Unicode (Basic) base layer](docs/keyboard-basic-base.png)
