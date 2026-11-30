@@ -15,6 +15,28 @@ Get the ready-to-run installer from the
 [**v1.0 release**](https://github.com/Gwasi/lisu-unicode-keyboard/releases/tag/v1.0):
 `LisuUnicodeKeyboard.pkg`.
 
+## About the macOS warning
+
+When you select this input source in System Settings, macOS may show:
+
+> Installed Input Source — The developer can access anything you type with this
+> input source. This could include sensitive information such as your credit card
+> number or home address.
+
+This is a **generic Apple warning** shown for every third-party input source,
+including plain `.keylayout` files and Ukelele bundles. It describes what an
+input source *could* do, not what this one does.
+
+`LisuUnicodeBasic.keylayout` is a static XML key map: virtual key codes → Unicode
+characters. It contains **no executable code, no scripts, no network access, no
+telemetry, and no keystroke logging**. Its complete source is in this repository
+(`LisuUnicodeBasic.keylayout` and `build_lisu_layouts.py`), so you can verify it
+yourself.
+
+macOS shows the keyboard preview only for layouts signed by Apple, which is why
+this layout shows the warning instead. The full key maps are pictured below and
+in `docs/`.
+
 ## Keyboard layout
 
 ![Lisu Unicode (Basic) base layer](docs/keyboard-basic-base.png)
