@@ -62,7 +62,7 @@ chmod 755 "$SUPPORT/Uninstall.command"
 echo "==> Creating component package"
 pkgbuild --root "$PKGROOT" \
          --identifier org.lisu.keyboard.layouts \
-         --version 1.0 \
+         --version 1.1 \
          --install-location / \
          --ownership recommended \
          "$BUILD/component.pkg"
@@ -90,7 +90,7 @@ cat > "$BUILD/distribution.xml" <<'EOF'
     <choice id="org.lisu.keyboard.layouts" visible="false" title="Lisu Keyboard Layouts">
         <pkg-ref id="org.lisu.keyboard.layouts"/>
     </choice>
-    <pkg-ref id="org.lisu.keyboard.layouts" version="1.0" auth="root" onConclusion="none">component.pkg</pkg-ref>
+    <pkg-ref id="org.lisu.keyboard.layouts" version="1.1" auth="root" onConclusion="none">component.pkg</pkg-ref>
 </installer-gui-script>
 EOF
 
@@ -99,7 +99,7 @@ productbuild --distribution "$BUILD/distribution.xml" \
              --resources "$RES" \
              --package-path "$BUILD" \
              --identifier org.lisu.keyboard.installer \
-             --version 1.0 \
+             --version 1.1 \
              "$ROOT/LisuUnicodeKeyboard.pkg"
 
 echo "==> Result"

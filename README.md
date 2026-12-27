@@ -12,7 +12,7 @@ All files in this project live in this folder. Paths below are relative to it.
 ## Download
 
 Get the ready-to-run installer from the
-[**v1.0 release**](https://github.com/Gwasi/lisu-unicode-keyboard/releases/tag/v1.0):
+[**v1.1 release**](https://github.com/Gwasi/lisu-unicode-keyboard/releases/tag/v1.1):
 `LisuUnicodeKeyboard.pkg`.
 
 ## About the macOS warning
