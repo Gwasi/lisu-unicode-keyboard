@@ -25,6 +25,15 @@ var expectedCases: [String: [Case]] = [
         Case(keyCode: 9, shift: false, expected: "\u{A4E6}", label: "V -> ꓦ"),
         Case(keyCode: 49, shift: false, expected: " ", label: "Space"),
         Case(keyCode: 49, shift: true, expected: " ", label: "Shift+Space"),
+        Case(keyCode: 51, shift: false, expected: "\u{0008}", label: "Delete (Backspace)"),
+        Case(keyCode: 51, shift: true, expected: "\u{0008}", label: "Shift+Delete (Backspace)"),
+        Case(keyCode: 117, shift: false, expected: "\u{007F}", label: "Forward Delete"),
+        Case(keyCode: 117, shift: true, expected: "\u{007F}", label: "Shift+Forward Delete"),
+        Case(keyCode: 53, shift: false, expected: "\u{001B}", label: "Escape"),
+        Case(keyCode: 123, shift: false, expected: "\u{001C}", label: "Left Arrow"),
+        Case(keyCode: 124, shift: false, expected: "\u{001D}", label: "Right Arrow"),
+        Case(keyCode: 125, shift: false, expected: "\u{001F}", label: "Down Arrow"),
+        Case(keyCode: 126, shift: false, expected: "\u{001E}", label: "Up Arrow"),
     ],
 ]
 

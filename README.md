@@ -94,6 +94,9 @@ The package is **unsigned**; if Gatekeeper warns, right-click the `.pkg` and cho
 - Lisu is unicameral, so **Caps Lock is inert** — it does not change output.
 - **Option+Space** also inserts a space; **Command+Space** and **Control+Space** are
   left empty so Spotlight and input-source switching keep working.
+- **Delete (Backspace)**, **Forward Delete (Fn+Delete)**, **Escape**, the arrow keys,
+  **Home/End** and **Page Up/Down** emit their standard control characters on every
+  layer, so editing and navigation work while the Lisu layout is active.
 - The layout covers **all 48 Lisu characters** U+A4D0–U+A4FF, plus the modifier
   letters `ʼ` (U+02BC) and `ˍ` (U+02CD) and the two-tone sequences
   `ꓹꓼ` and `ꓸꓼ` (`maxout="2"`).
@@ -112,9 +115,13 @@ The package is **unsigned**; if Gatekeeper warns, right-click the `.pkg` and cho
 ## Verify
 
 ```sh
-xmllint --noout --valid LisuUnicodeBasic.keylayout
-swift verify_lisu_layouts.swift                     # native UCKeyTranslate test
+python3 build_lisu_layouts.py        # regenerate + structural XML check
+swift verify_lisu_layouts.swift      # native UCKeyTranslate test
 ```
+
+The layout is XML 1.1 because control-character references such as Backspace
+(`&#x0008;`) are not allowed in XML 1.0; `xmllint` does not support XML 1.1,
+so use the checks above instead.
 
 ## License
 
